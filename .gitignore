@@ -1,0 +1,23 @@
+# Python / ML Service
+ml-service/.venv/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment & secrets
+.env
+*.env.local
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Java / Spring Boot Backend
+backend/target/
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
